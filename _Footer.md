@@ -1,0 +1,1 @@
+Written from the [Carom source](https://github.com/BaryoDev/Carom). The repository is the source of truth; if a page disagrees with the code, the code wins. Licensed [MPL-2.0](https://github.com/BaryoDev/Carom/blob/master/LICENSE).
